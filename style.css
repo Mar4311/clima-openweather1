@@ -1,0 +1,95 @@
+:root {
+    --neon-cyan: #00f0ff;
+}
+
+body {
+    background: radial-gradient(circle at center, #0a0a2a 0%, #000000 100%);
+    color: #ffffff;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    overflow-x: hidden;
+}
+
+.neon-title {
+    color: #ffffff;
+    text-shadow: 
+        0 0 10px var(--neon-cyan),
+        0 0 20px var(--neon-cyan),
+        0 0 40px #00aaff;
+}
+
+.text-cyan { color: var(--neon-cyan); }
+
+.neon-input {
+    background: rgba(10, 10, 42, 0.9);
+    border: 3px solid var(--neon-cyan);
+    box-shadow: 0 0 15px var(--neon-cyan),
+                inset 0 0 10px rgba(0, 240, 255, 0.3);
+    border-radius: 50px;
+}
+
+.neon-input input {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.neon-input input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.neon-btn {
+    background: var(--neon-cyan);
+    color: #000;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px var(--neon-cyan);
+    transition: all 0.3s;
+}
+
+.neon-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #00f0ff;
+}
+
+.weather-card {
+    background: rgba(10, 10, 42, 0.95);
+    border: 2px solid var(--neon-cyan);
+    border-radius: 20px;
+    box-shadow: 0 0 25px var(--neon-cyan),
+                0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: all 0.4s ease;
+    overflow: hidden;
+}
+
+.weather-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 40px var(--neon-cyan);
+}
+
+.weather-card .close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    color: #ff0088;
+    font-size: 1.5rem;
+    text-shadow: 0 0 10px #ff0088;
+    cursor: pointer;
+}
+
+.temp {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 0 0 20px var(--neon-cyan);
+}
+
+.icon-weather {
+    filter: drop-shadow(0 0 20px var(--neon-cyan));
+}
